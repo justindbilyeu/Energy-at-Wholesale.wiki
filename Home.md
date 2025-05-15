@@ -104,6 +104,33 @@ A 2024 Travis County ruling (*Smith v. Teravista HOA*) clarified that HOAs can o
 
 ---
 
+# Module 4: Solar Cell Technologies
+
+## Overview
+This module explores the core technologies behind solar energy generation—solar cells. It introduces the primary types of solar cells in the residential market, including emerging innovations that may shape the future of solar panel design and performance.
+
+## Topics Covered
+- **Monocrystalline Silicon** – High-efficiency, premium cells
+- **Polycrystalline Silicon** – Cost-effective, slightly less efficient
+- **Thin-Film Solar Cells** – Lightweight and flexible, lower efficiency
+- **Multi-Junction Solar Cells** – Highest lab-tested efficiency (>40%), still expensive
+- **Perovskite Solar Cells** – Promising new material class, still in development
+
+## Key Takeaways
+- Monocrystalline and polycrystalline cells dominate residential markets.
+- Thin-film and emerging tech like perovskite offer flexibility and cost reduction, but often lower performance.
+- Multi-junction cells are used in satellites and advanced research; they are not common in homes—yet.
+
+## Real-World Example
+> A 2025 NREL study shows perovskite/silicon tandem cells could exceed 30% efficiency with lower costs—pending durability breakthroughs.
+
+---
+
+# Module 5: The Science Behind Solar Panels
+
+## Overview
+This module dives
+
 ## 5. Is Solar Right for Your Roof?
 
 ### Best Roof Types:
